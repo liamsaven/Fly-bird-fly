@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { margin: 0; background: #111; display: flex; justify-content: center; align-items: center; height: 100vh; }
+    #dot {
+      width: 20px; height: 20px;
+      background: white; border-radius: 50%;
+      cursor: pointer; transition: width 0.2s, height 0.2s;
+    }
+  </style>
+</head>
+<body>
+  <div id="dot"></div>
+  <script>
+    let size = 20;
+    const dot = document.getElementById('dot');
+    dot.addEventListener('click', () => {
+      size *= 2;
+      dot.style.width = size + 'px';
+      dot.style.height = size + 'px';
+    });
+  </script>
+</body>
+</html>
